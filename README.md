@@ -1,1 +1,5 @@
-# PLATADMLFD
+git init -b main
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/TarwaGal/PLATADMLFD.git
+git push -u origin main
